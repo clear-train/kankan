@@ -138,6 +138,8 @@
 | ✅ | 为了证明自己是人，人们开始故意写错字 | 这不是识别真伪，是识别不合规矩 | `docs/now/63-ai-flavor.md` |
 | ✅ | LibTV：一个卖视频工具的公司，先学会开健身房 | 工具商夹在模型厂和创作者中间，只能先补贴换人 | `docs/now/64-libtv.md` |
 | ✅ | 百度世界：下一幕是「智能组织」 | 只换电机不重摆车间，产量不会变 | `docs/now/65-baidu-world.md` |
+| ✅ | 有人用 AI 证明了黎曼猜想，然后没人看得懂 | 验证能告诉你对不对，不能告诉你为什么 | `docs/now/69-riemann.md` |
+| ✅ | 给模型编家世的人，编的是自己想要的那个家 | 感情没地方放，就找了个不会还嘴的地方放 | `docs/now/70-model-persona.md` |
 | ✅ | DeepSeek 全家桶应用 API | 脏活变计费项，门槛掉一大截 | `docs/now/66-deepseek-api.md` |
 | ✅ | 模型自己发明了一条禁令 | 读的是词不是事，账单寄给了别人 | `docs/now/67-astra-shutdown.md` |
 | ✅ | 一句 AI 写的台词播放 55 亿次 | 空台词才好填，模板跑得比剧快 | `docs/now/68-bu-shao-xin.md` |
