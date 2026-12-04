@@ -24,6 +24,7 @@
 | [一个人干十个的活](/industry/47-one-person-ten-jobs) | 变小的不是人数，是让十个人同步的成本 |
 | [选底座：GLM，还是 GPT](/industry/48-glm-or-gpt) | 不是选最强的，是选断供那天还能不能开机 |
 | [不是用超了，是第一次开发票](/industry/49-cost-visibility) | 老成本没有发票，账单只是把它数清楚了 |
+| [为什么额度都按五小时和一周重置](/industry/50-reset-window) | 你买的不是能力，是一段时间里的机队 |
 
 ## 这一卷还缺什么
 
